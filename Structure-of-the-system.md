@@ -1,1 +1,1 @@
-##TODO : Create Structure issue and add the URL here
+![Structure of the codebase explained in block diagrams](https://user-images.githubusercontent.com/59704142/125484752-0af2b8e8-6e05-4766-8912-aeaf3b4c059c.png)
